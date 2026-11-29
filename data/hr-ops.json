@@ -65,6 +65,12 @@
    "color": "#5AB4E5"
   },
   {
+   "id": "t6c",
+   "label": "Di 01.12. · 08:30",
+   "title": "Morgen-Check: HR-Service",
+   "color": "#2B8C86"
+  },
+  {
    "id": "ki",
    "label": "Di 01.12.",
    "title": "HR-Systeme, HR-Software & KI",
@@ -2567,6 +2573,81 @@
    "h": "Urlaub verfällt nur, wenn der Arbeitgeber vorher konkret hingewiesen hat.",
    "x": "Ohne rechtzeitigen, konkreten Hinweis des Arbeitgebers verfällt der Urlaub nicht. HR sollte den Hinweis sofort nachholen. Wird das Arbeitsverhältnis beendet und kann der Urlaub nicht mehr genommen werden, ist er abzugelten.",
    "s": "Skript Kapitel 4 · 3.3 Mitwirkung des Arbeitgebers und Kapitel 6 Fall Kienzle · § 7 Bundesurlaubsgesetz"
+  },
+  {
+   "id": "t6c-1",
+   "round": "t6c",
+   "q": "Eine Mitarbeiterin fragt per Mail: „Wo finde ich meine letzten Gehaltsabrechnungen?“ Im Portal sind sie abrufbar. Welche Bearbeitungsebene ist das?",
+   "o": [
+    "Ebene 0 – Self-Service: Weg zeigen",
+    "Ebene 2 – Prüfung im Einzelfall",
+    "Ebene 3 – Eskalation an Payroll",
+    "Gar keine – die Mail wird ignoriert"
+   ],
+   "a": 0,
+   "h": "Kann die Person es selbst finden?",
+   "x": "Die Antwort liegt im Portal. HR zeigt den Weg, damit die Person die Abrechnungen künftig selbst findet. Abrechnungen per Mail an eine private Adresse zu schicken, ist wegen des Schutzbedarfs von Gehaltsdaten keine gute Lösung.",
+   "s": "Skript HR-Service, Abschnitte 1.4 und 4.2"
+  },
+  {
+   "id": "t6c-2",
+   "round": "t6c",
+   "q": "Was misst die Reaktionszeit im HR-Service?",
+   "o": [
+    "Die Zeit bis zur Erledigung des Vorgangs",
+    "Die Zeit bis zur ersten Rückmeldung an die Person",
+    "Die Dauer eines Telefonats",
+    "Die Zeit bis zur Freigabe durch die Führungskraft"
+   ],
+   "a": 1,
+   "h": "Es geht um das erste Lebenszeichen.",
+   "x": "Reaktionszeit ist die Zeit bis zur ersten Rückmeldung: Eingang bestätigt, wer kümmert sich, bis wann. Die Bearbeitungszeit reicht bis zur Erledigung. Menschen akzeptieren meist, dass etwas dauert – schwer erträglich ist, nicht zu wissen, woran sie sind.",
+   "s": "Skript HR-Service, Abschnitt 1.7"
+  },
+  {
+   "id": "t6c-3",
+   "round": "t6c",
+   "q": "Eine Mail mit dem Betreff „Kurze Frage zu Überstunden“ enthält im dritten Absatz, dass ein Kollege die Mitarbeiterin festgehalten und Bemerkungen über ihr Aussehen gemacht hat. Was ist die richtige erste Reaktion?",
+   "o": [
+    "Zuerst die Überstundenfrage beantworten, den Rest übergehen",
+    "Noch am selben Tag persönlich Kontakt aufnehmen, ohne absolute Vertraulichkeit zu versprechen",
+    "Sofort den Kollegen zur Rede stellen",
+    "Antworten, dass HR für Konflikte nicht zuständig ist"
+   ],
+   "a": 1,
+   "h": "Der Betreff ist kein Triage-System.",
+   "x": "Es geht um eine mögliche sexuelle Belästigung (§ 3 Abs. 4 AGG). Der Arbeitgeber muss Schutzmaßnahmen prüfen (§ 12 AGG). HR nimmt zeitnah persönlich Kontakt auf, sagt offen, was vertraulich bleiben kann und was nicht, und bindet die zuständige Stelle ein.",
+   "s": "Skript HR-Service, Übung 1 und Abschnitt 3.2 · §§ 3, 12, 13 AGG"
+  },
+  {
+   "id": "t6c-4",
+   "round": "t6c",
+   "q": "Ein Mitarbeiter meldet seine Elternzeit per E-Mail an. Reicht das?",
+   "o": [
+    "Nein, es braucht immer einen unterschriebenen Brief",
+    "Ja, für das Elternzeitverlangen genügt seit dem 01.05.2025 die Textform",
+    "Nur, wenn die Führungskraft zustimmt",
+    "Nur mit Formular der Elterngeldstelle"
+   ],
+   "a": 1,
+   "h": "Bürokratieentlastung 2025.",
+   "x": "Seit dem 01.05.2025 genügt für das Elternzeitverlangen die Textform (§ 16 Abs. 1 BEEG), eine E-Mail reicht also. HR bestätigt den Eingang, prüft die Frist von sieben Wochen und merkt den Kündigungsschutz vor (§ 18 BEEG).",
+   "s": "Skript HR-Service, Übung 1 · §§ 16, 18 BEEG"
+  },
+  {
+   "id": "t6c-5",
+   "round": "t6c",
+   "q": "Eine Kollegin sagt: „Ich muss dir was erzählen, aber versprich, dass es unter uns bleibt.“ Was tut HR?",
+   "o": [
+    "Sofort versprechen – sonst erzählt sie nichts",
+    "Die Grenze vor dem Inhalt nennen: vertraulich, so weit es geht, aber bei Gefahr muss HR handeln",
+    "Das Gespräch ablehnen",
+    "Sie an den Betriebsrat verweisen"
+   ],
+   "a": 1,
+   "h": "Erst die Grenze, dann der Inhalt.",
+   "x": "HR kann absolute Vertraulichkeit nicht versprechen, wenn Schutzpflichten des Arbeitgebers betroffen sein könnten. Deshalb nennt HR die Grenze, bevor die Person ins Detail geht, und sagt zu, vorher zu erklären, was mit der Information passiert.",
+   "s": "Skript HR-Service, Abschnitt 3.2 und Übung 2"
   }
  ]
 }
