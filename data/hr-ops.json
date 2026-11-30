@@ -2577,16 +2577,16 @@
   {
    "id": "t6c-1",
    "round": "t6c",
-   "q": "Eine Mitarbeiterin fragt per Mail: „Wo finde ich meine letzten Gehaltsabrechnungen?“ Im Portal sind sie abrufbar. Welche Bearbeitungsebene ist das?",
+   "q": "Eine Mitarbeiterin schreibt: „Ich finde meine Gehaltsabrechnungen im Portal nicht.“ Sie liegen dort aber zum Abruf bereit. Auf welcher Ebene bearbeitet HR diese Anfrage?",
    "o": [
-    "Ebene 0 – Self-Service: Weg zeigen",
-    "Ebene 2 – Prüfung im Einzelfall",
-    "Ebene 3 – Eskalation an Payroll",
-    "Gar keine – die Mail wird ignoriert"
+    "Ebene 0 – Self-Service: HR muss nichts tun",
+    "Ebene 1 – Standardauskunft: den Weg ins Portal zeigen",
+    "Ebene 2 – Prüfung im Einzelfall durch Payroll",
+    "Ebene 3 – Eskalation an die IT"
    ],
-   "a": 0,
-   "h": "Kann die Person es selbst finden?",
-   "x": "Die Antwort liegt im Portal. HR zeigt den Weg, damit die Person die Abrechnungen künftig selbst findet. Abrechnungen per Mail an eine private Adresse zu schicken, ist wegen des Schutzbedarfs von Gehaltsdaten keine gute Lösung.",
+   "a": 1,
+   "h": "Das Thema ist Self-Service – aber sie ist dort nicht weitergekommen.",
+   "x": "Das Thema gehört auf Ebene 0: Die Abrechnungen liegen im Portal. Weil die Mitarbeiterin sie dort nicht gefunden hat, wird ihre Anfrage zur Standardauskunft auf Ebene 1. HR zeigt den Weg, damit sie es beim nächsten Mal wieder selbst lösen kann. Fehlt ihr der Zugang, wird es Ebene 2. Abrechnungen per Mail an eine private Adresse zu schicken, ist wegen des Schutzbedarfs von Gehaltsdaten keine gute Lösung.",
    "s": "Skript HR-Service, Abschnitte 1.4 und 4.2"
   },
   {
