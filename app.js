@@ -24,6 +24,7 @@ const store = {
 /* Kurs-Zugang: ?kurs=hr-ops bzw. ?kurs=ld legt dieses Gerät auf einen Kurs fest, ?kurs=alle hebt das auf. */
 (() => { const k = params.get("kurs"); if (!k) return; if (k === "alle") store.del("btaq-kurs"); else store.set("btaq-kurs", k); })();
 const LOCK = store.get("btaq-kurs", null);
+const inR = (c, q, rid) => q.round === rid || ((c.rounds.find(r => r.id === rid) || {}).pick || []).includes(q.id);
 const fmt = n => Math.round(n).toLocaleString("de-DE");
 function setConn(state, text) {
   $conn.hidden = !state;
@@ -392,7 +393,7 @@ async function viewHostSetup() {
       <div class="field">Runden <span class="small muted">(mehrere möglich)</span></div>
       <div class="list">${c.rounds.map(r => `
         <label class="pick" style="--c:${esc(r.color)}"><input type="checkbox" value="${esc(r.id)}">
-          <span><span class="k">${esc(r.label)}</span><br><span class="t">${esc(r.title)}</span><br><span class="m">${c.questions.filter(q => q.round === r.id).length} Fragen</span></span></label>`).join("")}</div>`;
+          <span><span class="k">${esc(r.label)}</span><br><span class="t">${esc(r.title)}</span><br><span class="m">${c.questions.filter(q => inR(c, q, r.id)).length} Fragen</span></span></label>`).join("")}</div>`;
   };
   $c.onchange = showRounds; await showRounds();
   document.getElementById("h-back").onclick = () => go("start");
@@ -404,7 +405,7 @@ async function viewHostSetup() {
     const c = await loadCourse($c.value);
     const sel = [...document.querySelectorAll("#h-rounds input:checked")].map(i => i.value);
     if (!sel.length) { document.getElementById("h-err").textContent = "Bitte mindestens eine Runde auswählen."; return; }
-    let qs = c.questions.filter(q => sel.includes(q.round));
+    let qs = c.questions.filter(q => sel.some(id => inR(c, q, id)));
     if (document.getElementById("h-order").value === "mix") qs = shuffle(qs);
     const n = Number(document.getElementById("h-count").value);
     if (n) qs = qs.slice(0, n);
@@ -721,7 +722,7 @@ async function viewSoloCourse(courseId) {
       <h1>${esc(c.title)}: allein üben</h1>
       <p class="muted">So gibt es Punkte: ${esc(RULES)} Nach jeder Frage siehst du die Begründung und die Fundstelle im Skript.</p>
       <div class="list">
-        ${c.rounds.map(r => `<button class="pick" style="--c:${esc(r.color)}" data-r="${esc(r.id)}"><span class="k">${esc(r.label)}</span><span class="t">${esc(r.title)}</span><span class="m">${c.questions.filter(q => q.round === r.id).length} Fragen</span></button>`).join("")}
+        ${c.rounds.map(r => `<button class="pick" style="--c:${esc(r.color)}" data-r="${esc(r.id)}"><span class="k">${esc(r.label)}</span><span class="t">${esc(r.title)}</span><span class="m">${c.questions.filter(q => inR(c, q, r.id)).length} Fragen</span></button>`).join("")}
         <button class="pick" style="--c:var(--ink)" data-r="mix"><span class="k">Alle Kurstage</span><span class="t">Gemischte Runde</span><span class="m">15 Zufallsfragen</span></button>
         <button class="pick" style="--c:var(--red)" data-r="wrong" ${wrong.length ? "" : "disabled"}><span class="k">Gezielt wiederholen</span><span class="t">Meine Fehler</span><span class="m">${wrong.length ? wrong.length + " Fragen" : "Noch leer"}</span></button>
       </div>
@@ -738,7 +739,7 @@ async function viewSoloCourse(courseId) {
   const gc = document.getElementById("g-cards"); if (gc) gc.onclick = () => viewGlossary(c, meta, "cards");
   $app.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
     const r = b.dataset.r;
-    let list = r === "mix" ? shuffle(c.questions).slice(0, 15) : r === "wrong" ? shuffle(wrong.map(id => c.byId[id])) : shuffle(c.questions.filter(q => q.round === r));
+    let list = r === "mix" ? shuffle(c.questions).slice(0, 15) : r === "wrong" ? shuffle(wrong.map(id => c.byId[id])) : shuffle(c.questions.filter(q => inR(c, q, r)));
     if (list.length) soloPlay(c, list, r);
   });
 }

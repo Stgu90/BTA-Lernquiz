@@ -77,10 +77,42 @@
    "color": "#C9B458"
   },
   {
+   "id": "t7c",
+   "label": "Mi 02.12. · 08:30",
+   "title": "Morgen-Check: HR-Systeme & KI",
+   "color": "#6E7B8B"
+  },
+  {
    "id": "bw",
    "label": "Mi 02.12.",
    "title": "Bescheinigungswesen & externe Stellen",
    "color": "#B38AE0"
+  },
+  {
+   "id": "fin",
+   "label": "Mi 02.12. · Finale",
+   "title": "Finale: alle Kurstage",
+   "color": "#E8380D",
+   "pick": [
+    "bm-6",
+    "bm-9",
+    "sv-12",
+    "sv-14",
+    "t1-3",
+    "t1-12",
+    "t2-1",
+    "t2-9",
+    "t3-1",
+    "t3-5",
+    "t4-5",
+    "t4-8",
+    "hs-4",
+    "hs-16",
+    "ki-2",
+    "ki-13",
+    "bw-1",
+    "bw-13"
+   ]
   }
  ],
  "questions": [
@@ -2648,6 +2680,81 @@
    "h": "Erst die Grenze, dann der Inhalt.",
    "x": "HR kann absolute Vertraulichkeit nicht versprechen, wenn Schutzpflichten des Arbeitgebers betroffen sein könnten. Deshalb nennt HR die Grenze, bevor die Person ins Detail geht, und sagt zu, vorher zu erklären, was mit der Information passiert.",
    "s": "Skript HR-Service, Abschnitt 3.2 und Übung 2"
+  },
+  {
+   "id": "t7c-1",
+   "round": "t7c",
+   "q": "Eine Arbeitszeitänderung ist im Personalsystem richtig erfasst. Die Schnittstelle zur Zeiterfassung meldet aber einen Fehler. Wann ist das Ticket der Mitarbeiterin wirklich erledigt?",
+   "o": [
+    "Sobald die Änderung im Personalsystem gespeichert ist",
+    "Wenn der richtige Wert im Folgesystem angekommen ist und sie eine verständliche Antwort hat",
+    "Wenn die IT den Fehler zur Kenntnis genommen hat",
+    "Mit der nächsten Gehaltsabrechnung, das System korrigiert sich selbst"
+   ],
+   "a": 1,
+   "h": "Denkt an Carla: Wo sah sie die Minusstunden?",
+   "x": "Ein Vorgang ist erst fertig, wenn die Folgesysteme den richtigen Wert haben und die Person erfährt, was geändert wurde und ab wann. Gespeichert ist nicht angekommen.",
+   "s": "Portalübung Fall Carla Neumann"
+  },
+  {
+   "id": "t7c-2",
+   "round": "t7c",
+   "q": "In einer Chatnachricht zur Krankmeldung nennt eine Mitarbeiterin ungefragt ihre Diagnose. Was passiert damit?",
+   "o": [
+    "Sie kommt in die Personalakte, damit alles vollständig ist",
+    "Sie geht an die Führungskraft, damit sie planen kann",
+    "Sie kommt nicht in die Akte – HR braucht die Arbeitsunfähigkeit, nicht die Krankheit",
+    "Sie wird in einer Notiz im Personalsystem vermerkt"
+   ],
+   "a": 2,
+   "h": "Was braucht HR für die Abwesenheit wirklich?",
+   "x": "Für die Abwesenheit zählt die Arbeitsunfähigkeit. Die Diagnose ist ein Gesundheitsdatum (Art. 9 DSGVO) und gehört nicht in die allgemeine Akte. HR prüft, ob die Information gelöscht werden muss.",
+   "s": "Portalübung Posteingang Akte"
+  },
+  {
+   "id": "t7c-3",
+   "round": "t7c",
+   "q": "Eine Kollegin will Bewerbungsunterlagen in einen frei verfügbaren KI-Chatbot kopieren, um schneller eine Zusammenfassung zu bekommen. Was ist das Hauptproblem?",
+   "o": [
+    "Die Zusammenfassung könnte zu lang werden",
+    "Personenbezogene Daten gehen an einen Anbieter, für den es keine Freigabe und keinen Vertrag gibt",
+    "KI-Chatbots dürfen in Deutschland grundsätzlich nicht genutzt werden",
+    "Es gibt kein Problem, solange die Bewerbung später gelöscht wird"
+   ],
+   "a": 1,
+   "h": "Wohin gehen die Daten, wenn man sie in ein fremdes Tool kopiert?",
+   "x": "Wer Bewerbungsdaten in ein nicht freigegebenes Tool kopiert, gibt personenbezogene Daten an einen Dritten weiter – ohne geprüfte Rechtsgrundlage und ohne Vertrag zur Auftragsverarbeitung. Dafür braucht es ein vom Unternehmen freigegebenes Werkzeug und klare Regeln.",
+   "s": "Skript HR-Systeme, digitale Prozesse und KI"
+  },
+  {
+   "id": "t7c-4",
+   "round": "t7c",
+   "q": "Der KI-Assistent im Portal fasst eine Akte mit einem falschen Arbeitszeitwert zusammen und schlägt die Minusstunden als Gesprächsthema vor. Was zeigt das?",
+   "o": [
+    "Die KI hat einen eigenen Fehler gemacht, der Datenstand war richtig",
+    "Die KI übernimmt den Datenfehler und macht ihn sogar plausibler",
+    "Die KI hat den Fehler erkannt und deshalb das Gespräch empfohlen",
+    "Mit einem besseren Prompt wäre das nicht passiert"
+   ],
+   "a": 1,
+   "h": "Woher hat die KI ihre Zahlen?",
+   "x": "Eine KI ist nur so gut wie der Datenstand, auf den sie zugreift. Ein falscher Wert im System wird in der Zusammenfassung nicht korrigiert, sondern weitergetragen – und wirkt durch die flüssige Formulierung noch glaubwürdiger.",
+   "s": "Portalübung KI-Assistent"
+  },
+  {
+   "id": "t7c-5",
+   "round": "t7c",
+   "q": "Der unterschriebene Arbeitsvertrag eines neuen Mitarbeiters wird in der digitalen Akte abgelegt. Wer sollte Zugriff bekommen?",
+   "o": [
+    "Alle, die Zugriff auf die Person im System haben, auch die Führungskraft",
+    "Nur die HR-Rollen, die ihn für ihre Aufgabe brauchen, etwa HR Operations und Payroll",
+    "Nur der Mitarbeiter selbst",
+    "Niemand, der Vertrag wird nur auf Papier aufbewahrt"
+   ],
+   "a": 1,
+   "h": "Zugriff nach Zweck, nicht nach Nähe zur Person.",
+   "x": "Jedes Dokument braucht eine Kategorie und eine Zugriffsregel. Den Vertrag brauchen HR Operations und Payroll; die Führungskraft braucht für ihre Aufgabe weder Gehalt noch Vertragsklauseln.",
+   "s": "Portalübung Posteingang Akte"
   }
  ]
 }
